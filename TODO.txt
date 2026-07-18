@@ -1,0 +1,47 @@
+TODO :
+	- Roues avant qui pivotent -> OK
+	- Roues qui tournent avec la vitesse -> OK
+	- Marques de pneu -> OK
+	- Lumière de freinage -> OK
+	- Frain à main -> OK
+	- Vitesses -> annulé
+	- Linear damping pour bloqué la voiture à l'arrêt -> OK
+	- Sons moteur !!!
+	- Inputs -> En cours
+	- Caméra plus dynamique -> OK
+	- Fumée drift
+	
+Game design
+	- Temps qui défile
+	- Chaque complétion de plot redonne du temps et du score
+	- Chaque fin de run -> upgrade
+
+Upgrades :
+	- Meilleur accéleration / vitesse max / drift ?
+	- Combo dur plus longtemps
+	- Drift fait plus de score
+	- Gagne plus de temps à chaque complétion
+
+Gérer le score :
+	- Créer un score global
+	- Créer un multiplicateur
+	- Créer des plots qui compte le score
+
+Plots :
+	- Classe générique avec une scene au centre
+	- Un radius
+	- Un score pour le valider
+	- Cercle lumineux autour qui démarque le radius
+	- Cercle qui se remplie avec le score qui monte
+
+Environnement : 
+	- Faire des sapins
+	- Faire des barrière
+	- Faire un grand pont suspendu
+	- Barrière tout autour de la map en cercle
+	- Sapins partout à l'extérieur
+	- Pont suspendu au dessus
+
+Credits : 
+	https://sfxr.me/
+	https://lynocs.itch.io/texture-pack
